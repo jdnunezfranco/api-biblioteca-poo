@@ -1,0 +1,28 @@
+{
+  "name": "api-biblioteca-poo",
+  "version": "1.0.0",
+  "description": "Recuperación de Programación Orientada a Objetos I - API de biblioteca con Express",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --test",
+    "test:1": "node --test test/paso1-item.test.js",
+    "test:2": "node --test test/paso2-herencia.test.js",
+    "test:3": "node --test test/paso3-repositorio.test.js",
+    "test:4": "node --test test/paso4-api.test.js",
+    "test:5": "node --test test/paso5-middleware.test.js",
+    "test:6": "node --test test/paso6-estructura.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.1.0",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
